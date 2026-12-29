@@ -1,0 +1,1 @@
+{ "name": "cozy-rain", "owner": { "name": "svertexy" }, "plugins": [ { "name": "cozy-rain", "source": "./cozy-rain", "description": "Cozy animated rain backdrop for Claude Code" } ] }
